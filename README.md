@@ -16,12 +16,9 @@ The **Firefighting Robot** is an innovative prototype designed to detect and ext
 3. Providing a scalable solution for larger fire management systems.
 4. Encouraging innovation in safety technology.
 
-## Images of the Project
+## Images and Video
 
-### Full Firefighting Robot
-![Firefighting Robot Front View](./images/firefighting_robot_front_view.png)
-
-![Firefighting Robot Side View](./images/firefighting_robot_side_view.png)
+[Watch the robot in action](Video1.mp4)
 
 ### Circuit Diagram
 ![Circuit Diagram](img.png)
